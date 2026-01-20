@@ -30,3 +30,28 @@ The algorithm follows these standard steps:
 5.  **Ranking:** Calculate the performance score for each alternative. The score ranges from 0 to 1, where a higher score indicates a better rank.
 
 ---
+
+## Example
+
+| Model | Price (In lakhs) | Fuel Efficiency (Km/Lit) | Comfort | Looks |
+|---|---|---|---|---|
+| Car1 | 4 | 15 | Good | Average |
+| Car2 | 8 | 16 | Good | Good |
+| Car3 | 10 | 17 | Excellent | Excellent |
+| Car4 | 3.5 | 16 | Average | Average |
+
+### input:
+
+```bash
+topsis sample.csv "0.25,0.25,0.25,0.25" "-,+,+,+" output.csv
+```
+
+### output:
+
+```bash 
+Model  Price  Fuel Efficiency  Comfort  Looks  Topsis Score  Rank
+ Car1    4.0               15        4      3      0.602439     1
+ Car2    8.0               16        4      4      0.384213     4
+ Car3   10.0               17        5      5      0.436903     3
+ Car4    3.5               16        3      3      0.566388     2
+```
