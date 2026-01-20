@@ -33,12 +33,24 @@ The algorithm follows these standard steps:
 
 ## Example
 
+sample.csv
+
+A csv file showing data for different car models having varying features.
+
 | Model | Price (In lakhs) | Fuel Efficiency (Km/Lit) | Comfort | Looks |
 |---|---|---|---|---|
 | Car1 | 4 | 15 | Good | Average |
 | Car2 | 8 | 16 | Good | Good |
 | Car3 | 10 | 17 | Excellent | Excellent |
 | Car4 | 3.5 | 16 | Average | Average |
+
+Note: Categorical values have been converted to numerical scales (Good=4, Average=3, Excellent=5).
+
+weights vector = [ 0.25 , 0.25 , 0.25 , 0.25 ]
+
+impacts vector = [ - , + , + , + ]
+
+Note: Price is a cost (-) factor, while Efficiency, Comfort, and Looks are benefit (+) factors.
 
 ### input:
 
