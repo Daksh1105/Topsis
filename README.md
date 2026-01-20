@@ -4,7 +4,7 @@
 [![Web Service](https://img.shields.io/badge/Web-App-green)](https://5bgz7halru5ecigf5thqkh.streamlit.app/)
 
 **Author:** Daksh Garg  
-**Type:** UCS757 - Predictive Analysis Assignment 1
+**Type:** UCS654 - Predictive Analysis Assignment 1
 
 ---
 
